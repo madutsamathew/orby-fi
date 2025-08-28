@@ -55,7 +55,7 @@ const TopNav = () => {
                 className={`text-foreground hover:text-primary ${isActive('/yield') ? 'text-primary bg-accent' : ''}`}
                 asChild
               >
-                <Link to="/yield">Yield</Link>
+                <Link to="/yield">Earn Yield</Link>
               </Button>
             </div>
           </div>
